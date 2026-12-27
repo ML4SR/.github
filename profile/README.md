@@ -1,15 +1,4 @@
-<img src="../banner.png" width="100%" alt="ML4SR: Machine Learning for Surface Reconstructions -- banner.">
-
-# Machine Learning for Surface Reconstructions
-
-We are a small subgroup of the 
-[Data-driven Atomistic Simulation group](https://www.aalto.fi/en/department-of-chemistry-and-materials-science/data-driven-atomistic-simulation-das)
-at the Aalto University in Finland focusing on atomic and electronic structure of surfaces and interactions with adsorbates.
-We use quantum mechanics and chemistry modelling based on _density functional theory_ as well as various _machine learning_ methods,
-such as _machine-learned inter atomic potentials_.
-We focus on systems, which are interesting for semiconductor industry, heterogeneous catalysis, new surface physics and chemistry and many more.
-The subgroup started based on funding from [the Research Council of Finland](https://www.aka.fi/en/)
-project [Towards Realistic Surface Structures](https://research.fi/en/results/funding/86328).
+	<p align="center"><img src="../banner.png" width="100%" align="top" alt="ML4SR: Machine Learning for Surface Reconstructions -- banner."><img src="../who-we-are/01-who-are-we.png" width="100%" align="top" alt="Who are we? We are a small subgroup of the"><a href="https://www.aalto.fi/en/department-of-chemistry-and-materials-science/data-driven-atomistic-simulation-das"><img src="../who-we-are/02-das-group.png" width="100%" align="top" alt="Data-driven Atomistic Simulation group"></a><img src="../who-we-are/03-research.png" width="100%" align="top" alt="at Aalto University in Finland, focusing on the atomic and electronic structure of surfaces and their interactions with adsorbates."><img src="../who-we-are/04-methods.png" width="100%" align="top" alt="We use quantum mechanics and chemistry modelling based on density functional theory as well as various machine learning methods, such as machine-learned interatomic potentials."><img src="../who-we-are/05-systems.png" width="100%" align="top" alt="We focus on systems that are interesting for the semiconductor industry, heterogeneous catalysis, new surface physics and chemistry, and many more."><img src="../who-we-are/06-funding.png" width="100%" align="top" alt="The subgroup started based on funding from"><a href="https://www.aka.fi/en/"><img src="../who-we-are/07-research-council.png" width="100%" align="top" alt="the Research Council of Finland"></a><a href="https://research.fi/en/results/funding/86328"><img src="../who-we-are/08-project.png" width="100%" align="top" alt="project Towards Realistic Surface Structures"></a></p>
 
 <img width="642" height="174" alt="image" src="https://github.com/user-attachments/assets/bb7ea945-4bd1-4c2b-9901-c23efc059141" />
 
