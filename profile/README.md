@@ -1,4 +1,4 @@
-<img src="banner.png" width="100%" alt="ML4SR: from measured signal to atomic structure. A diffraction pattern beside the disordered carbon network it was computed from.">
+<img src="../banner.png" width="100%" alt="ML4SR: from measured signal to atomic structure. A diffraction pattern beside the disordered carbon network it was computed from.">
 
 # Machine Learning for Surface Reconstructions
 
