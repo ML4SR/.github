@@ -7,8 +7,6 @@
 <img src="../who-we-are/06-funding.png" width="100%" align="top" alt="The subgroup started based on funding from"><a href="https://www.aka.fi/en/"><img src="../who-we-are/07-research-council.png" width="100%" align="top" alt="the Research Council of Finland"></a><a href="https://research.fi/en/results/funding/86328">
 <img src="../who-we-are/08-project.png" width="100%" align="top" alt="project Towards Realistic Surface Structures"></a></p>
 
-<img width="642" height="174" alt="image" src="https://github.com/user-attachments/assets/bb7ea945-4bd1-4c2b-9901-c23efc059141" />
-
 # Public repositories:
 
 [Reconstructed Semiconductor Surfaces](https://github.com/ML4SR/Semiconductor-surface-models) (thanks to: Thun Suebvattana!)
