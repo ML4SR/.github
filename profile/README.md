@@ -23,7 +23,8 @@
 <img src="../contacts/07-important-note.png" width="100%" align="top" alt="Important note Please do not send me emails about PhD studies or postdoctoral positions, unless stated otherwise here. I do not have funding and therefore cannot help you! Thank you for understanding.">
 <a id="other" href="#user-content-menu"><img src="../other/01-other.png" width="100%" align="top" alt="Other repositories, organizations and projects"></a>
 <a href="https://github.com/Probe-Particle"><img src="../other/02-probe-particle.png" width="100%" align="top" alt="Probe Particle"></a>
-<a href="https://gitlab.com/cest-group/PALIRS"><img src="../other/03-palirs.png" width="100%" align="top" alt="PALIRS (a Python-based active learning code for infrared spectroscopy)"></a></p>
+<a href="https://gitlab.com/cest-group/PALIRS"><img src="../other/03-palirs.png" width="100%" align="top" alt="PALIRS (a Python-based active learning code for infrared spectroscopy)"></a>
+<a href="https://huggingface.co/nitbha007/MACE4IR"><img src="../other/05-mace4irmol.png" width="100%" align="top" alt="MACE4IRmol (an uncertainty-aware foundation model for molecular infrared spectroscopy)"></a></p>
 
 <!-- ## Hi there 👋
 
