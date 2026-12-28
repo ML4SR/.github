@@ -10,7 +10,7 @@
 <a id="repositories" href="#user-content-menu"><img src="../repositories/01-repositories.png" width="100%" align="top" alt="Repositories"></a>
 <a href="https://github.com/ML4SR/Semiconductor-surface-models"><img src="../repositories/02-semiconductor-surfaces.png" width="100%" align="top" alt="Reconstructed Semiconductor Surfaces (thanks to Thun Suebvattana!)"></a>
 <a id="people" href="#user-content-menu"><img src="../people/01-people.png" width="100%" align="top" alt="People"></a>
-<img src="../people/02-ondrej-krejci.png" width="100%" align="top" alt="Ondřej Krejčí, Principal investigator">
+<a href="https://github.com/ML4SR/.github/blob/main/cv/ondrej-krejci/README.md"><img src="../people/02-ondrej-krejci.png" width="100%" align="top" alt="Ondřej Krejčí, Principal investigator (go to short CV)"></a>
 <img src="../people/03-nehad-ahmed.png" width="100%" align="top" alt="Nehad Ahmed, PhD researcher, Since August 2026">
 <img src="../people/04-vivaan-pitalia.png" width="100%" align="top" alt="Vivaan Pitalia, BSc student, Since January 2027">
 <img src="../people/05-former-members.png" width="100%" align="top" alt="Formerly supervised students and interns (while being part of other groups): Nitik Bhatia, PhD student, October 2022 – December 2026; Prajwal Pisal, PhD student, August 2022 – December 2026; Thun Suebvattana, BSc student, September 2026 – December 2026; Gianmarco Modena, Summer intern, June 2026 – September 2026; Barnik Brata, BSc student and summer intern, May 2023 – August 2023; Niko Toikka, BSc student and summer intern, June 2021 – August 2021; Konrad Kusiak, Summer intern, June 2020 – August 2020">
